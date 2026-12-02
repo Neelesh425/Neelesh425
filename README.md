@@ -1,7 +1,7 @@
 # Hi 👋 I'm Neelesh Ranjan
 
 ## 💫 About Me:
-I am a final-year computer engineering student at Dumka Engineering College (Jharkhand University of Technology), passionate about building intelligent systems, exploring autonomous AI, and crafting robust full-stack applications. When I'm not coding, you'll find me playing chess or watching cricket!
+I am a computer science engineer from Dumka Engineering College (Jharkhand University of Technology), passionate about building intelligent systems, exploring autonomous AI, and crafting robust full-stack applications. When I'm not coding, you'll find me playing chess or watching cricket!
 
 ---
 
